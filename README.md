@@ -1,34 +1,32 @@
-# 👋 Hi, I'm Pawan
+# 👋 Hi, I'm Pawan Kumar Singh  
 
-💻 I'm passionate about Web Development & Android App Development  
-🚀 I love creating projects and learning new technologies  
+🌐 Web Developer | 📱 App Developer | 🔥 Tech Enthusiast  
 
----
-
-### 🔥 Skills
-- HTML, CSS, 
-- Firebase,
+💡 I love creating modern websites and experimenting with new technologies.  
+📌 Currently learning and building projects with Firebase & Web Development.
 
 ---
 
-### 📌 Projects
-| Project | Description |
-|--------|-------------|
-| Portfolio Website | Personal portfolio website using HTML |
-| My App | Android WebView application |
-| Blog Website | Blogging system with Firebase |
+### 🧠 Skills
+✔ HTML  
+✔ CSS  
+✔ Firebase  
 
 ---
 
 ### 🌐 Connect With Me
-📸 Instagram: https://www.instagram.com/creator__1619?igsh=MTR4NjFudTh6bWZxeg==
-📧 Email: pawankushwaha1515@gmail.com
+📧 Email: **pawankushwaha1515@gmail.com**  
+🔗 Instagram: **https://www.instagram.com/creator__1619?igsh=MTR4NjFudTh6bWZxeg==**  
+🔗 LinkedIn: **https://www.linkedin.com/in/pawan-kr-35786a326?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app**
 
 ---
 
 ### 📈 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=pstech1619&show_icons=true&theme=tokyonight)
-<!--
+![Pawan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pstech1619&show_icons=true&theme=tokyonight)
+
+---
+
+⭐ *Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.* 😎<!--
 **pstech1619/pstech1619** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
