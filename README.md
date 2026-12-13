@@ -16,6 +16,8 @@
 ✔ HTML  
 ✔ CSS  
 ✔ Firebase  
+supabase expert
+neon db expert 
 
 ---
 
